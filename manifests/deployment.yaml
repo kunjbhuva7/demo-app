@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bhuva-demo
+  labels:
+    app: bhuva-demo
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: bhuva-demo
+  template:
+    metadata:
+      labels:
+        app: bhuva-demo
+    spec:
+      containers:
+      - name: bhuva-demo
+        image: nginx: latest
+        ports:
+        - containerPort: 80
