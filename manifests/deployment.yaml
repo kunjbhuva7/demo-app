@@ -15,7 +15,7 @@ spec:
         app: bhuva-demo
     spec:
       containers:
-      - name: bhuva-demo
-        image: nginx: latest
-        ports:
-        - containerPort: 80
+        - name: bhuva-demo
+          image: nginx:latest
+          ports:
+            - containerPort: 80
